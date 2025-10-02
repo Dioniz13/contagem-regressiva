@@ -1,7 +1,3 @@
-let pontuação = prompt("Digite sua pontuação:");
-if (pontuação >= 1000) {
-    alert("Parabéns, você venceu!");
-
-} else {
-    alert("Tente novamente para ganhar.");
-}
+const saldo = 1500.75;
+const mensagem = `Seu saldo atual é de R$ ${saldo}.`;
+alert(mensagem);
