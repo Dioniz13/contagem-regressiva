@@ -1,3 +1,7 @@
-const saldo = 1500.75;
-const mensagem = `Seu saldo atual é de R$ ${saldo}.`;
-alert(mensagem);
+let contador = 10;
+
+while (contador >= 1) {
+    alert(`Contagem regressiva: ${contador}`);
+    contador--;
+}
+    
